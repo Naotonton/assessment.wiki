@@ -1,0 +1,17 @@
+# 診断結果
+- {userName}のいいところは声です。{userName}の特徴的は声は皆を惹きつけ、心に残ります。
+- {userName}のいいところはまなざしです。
+- {userName}のいいところは情熱です。
+- {userName}のいいところは厳しさです。
+- {userName}のいいところは知識です。
+- {userName}のいいところはユニークさです。
+- {userName}のいいところは見た目です。
+- {userName}のいいところは決断力です。
+- {userName}のいいところは思いやりです。
+- {userName}のいいところは感受性です。
+- {userName}のいいところは節度です。
+- {userName}のいいところは好奇心です。
+- {userName}のいいところは気配りです。
+- {userName}のいいところはその全てです。
+- {userName}のいいところは自制心です。
+- {userNaem}のいいところは優しさです。
